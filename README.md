@@ -18,12 +18,12 @@ An embedded RC surveillance platform combining three subsystems:
 ## Snapshots
 | Hardware / Test View | Radar GUI Output |
 | :--- | :--- |
-| ![Complete Hardware](docs/assets/complete-hardware.jpg) | ![Radar GUI - Clear](docs/assets/radar-gui-clear.png) |
-| ![Battery Power Supply](docs/assets/battery-power-supply.jpg) | — |
-| ![12 cm Obstacle Setup](docs/assets/obstacle-12cm-setup.jpg) | ![Radar GUI - 12 cm](docs/assets/radar-gui-12cm.png) |
-| ![5 cm Obstacle Setup](docs/assets/obstacle-5cm-setup.jpg) | ![Radar GUI - 5 cm](docs/assets/radar-gui-5cm.png) |
+| ![Complete Hardware](docs/assets/Complete%20Hardware.jpg) | ![Radar GUI - Clear](docs/assets/GUI%20of%20Radar%20when%20no%20obstacle%20is%20present.jpg) |
+| ![Battery Power Supply](docs/assets/Battery%20Powered%20Supply.jpg) | — |
+| ![12 cm Obstacle Setup](docs/assets/Obstacle%20is%20kept%20at%20around%2012%20cms.jpg) | ![Radar GUI - 12 cm](docs/assets/Radar%20when%20object%20is%20kept%20at%20about%2012cms.jpg) |
+| ![5 cm Obstacle Setup](docs/assets/Obstacle%20is%20kept%20at%20about%205cms.jpg) | ![Radar GUI - 5 cm](docs/assets/Radar%20when%20object%20is%20kept%20about%20at%20about%205cms.jpg) |
 
-> Note: In the 5 cm test capture (`radar-gui-5cm.png`), the Processing GUI footer reads `6 cm` at Angle `111°`.
+> Note: In the 5 cm test capture (`Radar when object is kept about at about 5cms.jpg`), the Processing GUI footer reads `6 cm` at Angle `111°`.
 
 ## Legal & Safety Notice
 - Intended strictly as an **academic communication-systems demonstration**. Operating active RF/Wi-Fi jamming equipment outside a shielded lab environment is illegal in most jurisdictions (including under India's Wireless Telegraphy/DoT rules). Do **not** deploy against live networks.
