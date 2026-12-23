@@ -1,0 +1,45 @@
+# Bluetooth-Controlled RC Surveillance Car with Ultrasonic Scanning & Wi-Fi Jamming
+
+Course project for **BECE304P – Analog Communication Systems** at **VIT Chennai** (April 2024), supervised by **Dr. Usha Kiran K**.
+
+## Collaboration & Role
+- Team: Bhavani Shri (22BEC1047), Srushti Vadnere (22BEC1141), Saswat Mishra (22BEC1155), P Aashi Apuurvaa (22BEC1212), Pushkar Nidagundi (22BEC1231), Harish Krishnan P (22BEC1361)
+- Context: Group academic project; confirm teammate consent before making the repository public.
+
+## Overview
+An embedded RC surveillance platform combining three subsystems:
+1. **Bluetooth Remote Control:** Wireless maneuvering via a mobile app sending single-character serial commands (`1`–`5`) to an Arduino UNO using `SoftwareSerial` (pins 7/8) and motor driver pins (2–5).
+2. **Ultrasonic Radar Scanner:** A servo-mounted HC-SR04 ultrasonic sensor sweeping `15°–165°` and streaming `angle,distance.` packets over UART (`9600` baud) to a **Processing** polar radar GUI (`40 cm` range display).
+3. **Wi-Fi Interference Module:** A relay-switched Wi-Fi module (block diagram and hardware notes list **ESP8266**; abstract and report text reference **ESP32**) powered by a 6× AA battery pack for controlled lab demonstration of 2.4 GHz interference concepts.
+
+## System Schematic / Block Diagram
+![System Block Diagram](docs/schematic/picutre/Schematic.png)
+
+## Snapshots
+| Hardware / Test View | Radar GUI Output |
+| :--- | :--- |
+| ![Complete Hardware](docs/assets/complete-hardware.jpg) | ![Radar GUI - Clear](docs/assets/radar-gui-clear.png) |
+| ![Battery Power Supply](docs/assets/battery-power-supply.jpg) | — |
+| ![12 cm Obstacle Setup](docs/assets/obstacle-12cm-setup.jpg) | ![Radar GUI - 12 cm](docs/assets/radar-gui-12cm.png) |
+| ![5 cm Obstacle Setup](docs/assets/obstacle-5cm-setup.jpg) | ![Radar GUI - 5 cm](docs/assets/radar-gui-5cm.png) |
+
+> Note: In the 5 cm test capture (`radar-gui-5cm.png`), the Processing GUI footer reads `6 cm` at Angle `111°`.
+
+## Legal & Safety Notice
+- Intended strictly as an **academic communication-systems demonstration**. Operating active RF/Wi-Fi jamming equipment outside a shielded lab environment is illegal in most jurisdictions (including under India's Wireless Telegraphy/DoT rules). Do **not** deploy against live networks.
+
+## Repository Contents
+- `src/bluetooth_rc_car.ino` — Arduino sketch for Bluetooth motor control
+- `src/ultrasonic_radar_arduino.ino` — Arduino sketch for servo + HC-SR04 sweep
+- `src/radar_gui.pde` — Processing 4 sketch rendering the live polar radar GUI
+- `docs/schematic/picutre/Schematic.png` — System block diagram / schematic
+- `docs/assets/` — Hardware photographs, power-supply view, test setups, and radar GUI captures
+- `docs/FinalProject.docx` — Project report (personal Biodata pages removed)
+- `LICENSE` — MIT License
+
+## Technical Notes & Quick Start
+- **Bluetooth Control (`src/bluetooth_rc_car.ino`):** Uses `SoftwareSerial(7, 8)` at `9600` baud; motor pins `2, 3` (left) and `4, 5` (right). *Note:* In the original sketch, `pinMode()` is not called for the motor pins, and `BT_input = mySerial.read()` reads a raw ASCII byte into a `String`—verify before flashing.
+- **Ultrasonic Radar (`src/ultrasonic_radar_arduino.ino` + `src/radar_gui.pde`):** Attach ultrasonic `trigPin = 10`, `echoPin = 11`, servo on pin `12`. Update the COM port string (`"COM5"`) in `radar_gui.pde` to match your system before running in Processing.
+
+## Skills & Stack
+Embedded Systems Design · Arduino (C/C++) · Processing (Java) · Bluetooth & Wi-Fi · HC-SR04 Ultrasonic Sensor · Servo Control · UART Serial Interfacing[cite: 31, 32, 33, 34, 35, 36, 45, 46, 47, 48, 49, 50, 51, 52]
