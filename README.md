@@ -3,7 +3,8 @@
 Course project for **BECE304P – Analog Communication Systems** at **VIT Chennai** (April 2024), supervised by **Dr. Usha Kiran K**.
 
 ## Collaboration & Role
-- Team: Bhavani Shri (22BEC1047), Srushti Vadnere (22BEC1141), Saswat Mishra (22BEC1155), P Aashi Apuurvaa (22BEC1212), Pushkar Nidagundi (22BEC1231), Harish Krishnan P (22BEC1361)
+- Lead / Hardware & Funding: Pushkar Nidagundi (22BEC1231) — funded, built, and supplied all hardware components for the prototype
+- Collaborators: Bhavani Shri (22BEC1047), Srushti Vadnere (22BEC1141), Saswat Mishra (22BEC1155), P Aashi Apuurvaa (22BEC1212), Harish Krishnan P (22BEC1361)
 - Context: Group academic project; confirm teammate consent before making the repository public.
 
 ## Overview
@@ -19,7 +20,7 @@ An embedded RC surveillance platform combining three subsystems:
 | Hardware / Test View | Radar GUI Output |
 | :--- | :--- |
 | ![Complete Hardware](docs/assets/Complete%20Hardware.jpg) | ![Radar GUI - Clear](docs/assets/GUI%20of%20Radar%20when%20no%20obstacle%20is%20present.jpg) |
-| ![Battery Power Supply](docs/assets/Battery%20Powered%20Supply.jpg) | — |
+| ![Battery Power Supply](docs/assets/Battery%20Powered%20Supply.jpg) | 6× AA power rail (no radar scan) |
 | ![12 cm Obstacle Setup](docs/assets/Obstacle%20is%20kept%20at%20around%2012%20cms.jpg) | ![Radar GUI - 12 cm](docs/assets/Radar%20when%20object%20is%20kept%20at%20about%2012cms.jpg) |
 | ![5 cm Obstacle Setup](docs/assets/Obstacle%20is%20kept%20at%20about%205cms.jpg) | ![Radar GUI - 5 cm](docs/assets/Radar%20when%20object%20is%20kept%20about%20at%20about%205cms.jpg) |
 
@@ -42,4 +43,4 @@ An embedded RC surveillance platform combining three subsystems:
 - **Ultrasonic Radar (`src/ultrasonic_radar_arduino.ino` + `src/radar_gui.pde`):** Attach ultrasonic `trigPin = 10`, `echoPin = 11`, servo on pin `12`. Update the COM port string (`"COM5"`) in `radar_gui.pde` to match your system before running in Processing.
 
 ## Skills & Stack
-Embedded Systems Design · Arduino (C/C++) · Processing (Java) · Bluetooth & Wi-Fi · HC-SR04 Ultrasonic Sensor · Servo Control · UART Serial Interfacing
+Embedded Systems Design · Arduino (C/C++) · Processing (Java) · Bluetooth & Wi-Fi · HC-SR04 Ultrasonic Sensor · Servo Control · UART Serial Interfacing[cite: 6, 7, 8, 9, 11, 12, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30, 32, 33]
